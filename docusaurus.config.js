@@ -5,7 +5,7 @@ const { themes } = require('prism-react-renderer');
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Orkata',
+  title: 'Orkland Kataloger',
   tagline: 'Orkland Kataloger',
   url: 'https://orklanddevops.github.io',
   baseUrl: '/orkata/',
@@ -43,9 +43,9 @@ const config = {
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
       navbar: {
-        title: 'Orkata',
+        title: 'Orkland Kataloger',
         logo: {
-          alt: 'Orkata logo',
+          alt: 'Orkland Kataloger logo',
           src: 'img/seal.png',
         },
         items: [

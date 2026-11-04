@@ -3,7 +3,7 @@ title: Begrepskatalog
 ---
 
 ## Hva er produktet?
-Begrepskatalogen gir oversikt over alle godkjente begrepene hentet fra Jira, tilgjengelig både internt og eksternt. Katalogen er **read-only** versjon av Jira, for å gjøre endringer på begrepene må dette gjøres i [Jira](https://jira.adeo.no/projects/BEGREP/issues/BEGREP-2220?filter=allissues). Katalogen visualiserer metadata om begrepene.
+Begrepskatalogen gir oversikt over alle godkjente begrepene hentet fra Jira, tilgjengelig både internt og eksternt. Katalogen er **read-only** versjon av Jira, for å gjøre endringer på begrepene må dette gjøres i Jira. Katalogen visualiserer metadata om begrepene.
 
 Disse metadataene er:
 
@@ -25,15 +25,3 @@ Begrepene innhentet fra Jira er lagt inn i en liste og sortert etter «sist oppd
 
 ## Hva kan man bruke det til?
 Begrepskatalogen skal først og fremst gi en komplett oversikt over alle godkjente begrep.
-
-## Hvordan komme i gang?
-Begrepskatalogen er tilgjengelig som et view i datakatalogen.
-
-* For internt bruk gå til: https://data.adeo.no/
-* For eksternt bruk gå til: https://dataverk.nav.no/
-
-## Kontaktinformasjon
-
-Ta kontakt med #datakatalog-intern på Slack
-
-

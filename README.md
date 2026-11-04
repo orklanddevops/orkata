@@ -1,6 +1,6 @@
-# Orkata
+# Orkland Kataloger
 
-Orkata is built with [Docusaurus 3](https://docusaurus.io/).
+Orkland Kataloger is built with [Docusaurus 3](https://docusaurus.io/).
 
 ### Installation
 
@@ -40,3 +40,5 @@ access token or separate deployment branch is needed. Deployments use the
 
 If a build fails, the existing published site stays available. Check the
 workflow run in the Actions tab for details.
+The Behandlingskatalog application is hosted separately at
+https://digikatalogen.orkland.kommune.no/.
