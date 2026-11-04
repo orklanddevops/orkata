@@ -1,4 +1,4 @@
-name: documentation
+name: deployment
 
 on:
   pull_request:
