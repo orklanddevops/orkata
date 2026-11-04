@@ -5,14 +5,14 @@ const { themes } = require('prism-react-renderer');
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'NAKA',
-  tagline: 'NAV Kataloger',
-  url: 'https://navikt.github.io',
-  baseUrl: '/naka/',
+  title: 'Orkata',
+  tagline: 'Orkland Kataloger',
+  url: 'https://orklanddevops.github.io',
+  baseUrl: '/orkata/',
   onBrokenLinks: 'warn',
   favicon: 'img/favicon.ico',
-  organizationName: 'navikt',
-  projectName: 'naka',
+  organizationName: 'orklanddevops',
+  projectName: 'orkata',
   trailingSlash: false,
   markdown: {
     hooks: {
@@ -27,8 +27,7 @@ const config = {
       ({
         docs: {
           sidebarPath: require.resolve('./sidebars.js'),
-          // Please change this to your repo.
-          editUrl: 'https://github.com/navikt/naka/edit/main/',
+          editUrl: 'https://github.com/orklanddevops/orkata/edit/main/',
           routeBasePath: '/',
         },
         theme: {
@@ -44,9 +43,9 @@ const config = {
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
       navbar: {
-        title: 'NAKA',
+        title: 'Orkata',
         logo: {
-          alt: 'NAKA logo',
+          alt: 'Orkata logo',
           src: 'img/seal.png',
         },
         items: [
@@ -57,7 +56,7 @@ const config = {
             label: 'docs',
           },
           {
-            href: 'https://github.com/navikt/naka',
+            href: 'https://github.com/orklanddevops/orkata',
             label: 'GitHub',
             position: 'right',
           },
