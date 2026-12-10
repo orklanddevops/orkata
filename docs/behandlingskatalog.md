@@ -26,7 +26,7 @@ Det er flere begreper innenfor personvern det kan være nyttig å ha kjennskap t
 ## 2.	Introduksjon til veilederen og ansvarsfordeling
 Denne veilederen er ment som hjelp og støtte til forvaltning og utfylling av innholdet i Behandlingskatalogen.
 
-Veilederen beskriver hvem som har ansvaret og hvordan Behandlingskatalogen skal oppdateres. Behandlingskatalogen er tilgjengelig for alle medarbeidere i Orkland kommune og er tilgjengelig på https://digikatalogen.orkland.kommune.no/. Veilederen beskriver hvilken informasjon som skal registreres for hver behandlingsaktivitet, og den gir eksempler på kategorier eller alternativer der det er relevant.
+Veilederen beskriver hvem som har ansvaret og hvordan Behandlingskatalogen skal oppdateres. Behandlingskatalogen er tilgjengelig for alle medarbeidere i Orkland kommune og er tilgjengelig på https://behandlingskatalogen.orkland.kommune.no/. Veilederen beskriver hvilken informasjon som skal registreres for hver behandlingsaktivitet, og den gir eksempler på kategorier eller alternativer der det er relevant.
 
 ### 2.1 Hvem har ansvaret for Behandlingskatalogen
 Ansvarsfordelingen skal følge Orkland kommunes gjeldende styringsdokumenter og interne rutiner.
